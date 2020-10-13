@@ -4,20 +4,42 @@
 
 > QUEST
 
-Id
+*Id
 * Name
 * Description
 * Image
 * Reward
 * Type [Basic/Extra]
 
+>Classr0om
 
+* Id
+* Name
+* Description
+* Students: {[] Student}
+* Mentors: {[] Mentor}
+* Image
 
+>Artifact
 
+* Id
+* Name
+* Description
+* Image
+* Cost 
+* Quantity
 
+>USER
 
-
-
+* Id
+* Name
+* Surname
+* Description
+* Email
+* Role [Admin/Mentor/Student/Guest] 
+* Image
+* Coins
+* Artifacts = {[] Artifact}
 
 BASIC API
 
