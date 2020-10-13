@@ -59,4 +59,5 @@ GET req{ } => res{ resource }
 DELETE req{ } => res{ }
 
 > ADDITIONAL ENDPOINT
+
 api/user/profile GET req{} => {user}
