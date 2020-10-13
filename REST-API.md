@@ -1,4 +1,23 @@
-RESOURCES = [ quests, artifacts, classrooms, users]
+1. RESOURCES = [ quests, artifacts, classrooms, users]
+
+2. SCHEMAS
+
+> QUEST
+
+Id
+* Name
+* Description
+* Image
+* Reward
+* Type [Basic/Extra]
+
+
+
+
+
+
+
+
 
 BASIC API
 
