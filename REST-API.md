@@ -11,7 +11,7 @@
 * Reward
 * Type [Basic/Extra]
 
->Classr0om
+>Classroom
 
 * Id
 * Name
@@ -41,7 +41,8 @@
 * Coins
 * Artifacts = {[] Artifact}
 
-BASIC API
+3. API
+> BASIC API
 
 api/{resource}
 
@@ -56,3 +57,6 @@ api/{resource}/{id}
 GET req{ } => res{ resource }
 
 DELETE req{ } => res{ }
+
+> ADDITIONAL ENDPOINT
+api/user/profile GET req{} => {user}
