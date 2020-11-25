@@ -1,7 +1,7 @@
 # Artifacts 
 
 * GET: api/artifacts
-req => {}
+> req => {}
 res =>
 [
   {
