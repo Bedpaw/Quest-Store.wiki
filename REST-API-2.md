@@ -1,8 +1,8 @@
 # Artifacts 
 
 * GET: api/artifacts  
-req => {}
-res =>
+req => {}  
+res =>  
 [
   {
     "id": 0,
@@ -14,8 +14,8 @@ res =>
     "type": "Basic"
   }
 ]
-* POST: api/artifacts
-req => {
+* POST: api/artifacts  
+req =>
 {
   "name": "string",
   "description": "string",
@@ -23,7 +23,7 @@ req => {
   "cost": 0,
   "quantity": 0,
   "type": "Basic"
-}
+}  
 res =>
 {
   "id": 0,
@@ -33,5 +33,5 @@ res =>
   "cost": 0,
   "quantity": 0,
   "type": "Basic"
-}
+}  
 
