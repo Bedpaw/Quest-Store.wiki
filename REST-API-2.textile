@@ -1,6 +1,6 @@
-# Artifacts 
+Artifacts 
 
-* GET: api/artifacts  
+GET: api/artifacts  
 req => {}  
 res =>  
 [  
@@ -14,7 +14,7 @@ res =>
     "type": "Basic"  
   }  
 ]  
-* POST: api/artifacts    
+POST: api/artifacts    
 req =>  
 {  
   "name": "string",  
@@ -65,7 +65,67 @@ req => {}
 res => {}
 
 
+***************************************************
+Quests
 
+GET: api/quests  
+req => {}  
+res =>  
+[
+  {
+    "id": 0,
+    "name": "string",
+    "description": "string",
+    "image": "string",
+    "reward": 0,
+    "type": "Basic"
+  }
+] 
+POST: api/quests    
+req =>  
+{
+  "id": 0,
+  "name": "string",
+  "description": "string",
+  "image": "string",
+  "reward": 0,
+  "type": "Basic"
+}
+res =>
+{
+  "id": 0,
+  "name": "string",
+  "description": "string",
+  "image": "string",
+  "reward": 0,
+  "type": "Basic"
+}
 
+GET: /api/quests/{id}
+req => {}
+res =>
+{
+  "id": 0,
+  "name": "string",
+  "description": "string",
+  "image": "string",
+  "reward": 0,
+  "type": "Basic"
+}
 
+PUT: /api/quests/{id}
+{
+  "id": 0,
+  "name": "string",
+  "description": "string",
+  "image": "string",
+  "reward": 0,
+  "type": "Basic"
+}
+res => {}
 
+DELETE: /api/quests/{id}
+req => {}
+res => {}
+
+**********************************************************************************
