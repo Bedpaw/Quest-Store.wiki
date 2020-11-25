@@ -1,8 +1,8 @@
 # Artifacts 
 
-* GET: api/artifacts
-  req => {}
-  res =>
+* GET: api/artifacts  
+req => {}
+res =>
 [
   {
     "id": 0,
