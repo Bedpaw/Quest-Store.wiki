@@ -1,6 +1,6 @@
 # Artifacts 
 
-GET: api/artifacts
+* GET: api/artifacts
 req => {}
 res =>
 [
@@ -14,7 +14,7 @@ res =>
     "type": "Basic"
   }
 ]
-POST: api/artifacts
+* POST: api/artifacts
 req => {
 {
   "name": "string",
